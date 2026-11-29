@@ -1,10 +1,10 @@
 # WeatherBot Autonomy Report
-Generated: 2026-11-28 20:16 UTC
+Generated: 2026-11-29 07:38 UTC
 
 ## Git
 
-- Local HEAD: `7e51d097 bot: update state 2026-11-28T13:52:01Z`
-- Remote master: `7e51d097 bot: update state 2026-11-28T13:52:01Z`
+- Local HEAD: `ff446c58 bot: update state 2026-11-29T02:47:15Z`
+- Remote master: `ff446c58 bot: update state 2026-11-29T02:47:15Z`
 ```text
 ## master...origin/master
 ```
@@ -30,7 +30,7 @@ Generated: 2026-11-28 20:16 UTC
 
 ## Activity
 
-- Last run age: `384.4` minutes
+- Last run age: `291.6` minutes
 - Runs last 1h / 2h / 24h: `0` / `0` / `60`
 - New positions last 24h: `0`
 - Errors last 24h: `0`
