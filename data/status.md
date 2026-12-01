@@ -1,5 +1,5 @@
 # WeatherBot Status
-_Auto-generated 2026-11-30 11:00 UTC_
+_Auto-generated 2026-11-30 23:59 UTC_
 
 ## Summary
 | Metric | Value |
