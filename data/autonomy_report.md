@@ -1,10 +1,10 @@
 # WeatherBot Autonomy Report
-Generated: 2026-12-17 22:13 UTC
+Generated: 2026-12-18 05:33 UTC
 
 ## Git
 
-- Local HEAD: `214800c3 bot: update state 2026-12-17T20:59:37Z`
-- Remote master: `214800c3 bot: update state 2026-12-17T20:59:37Z`
+- Local HEAD: `80c5bf79 bot: update state 2026-12-18T00:14:51Z`
+- Remote master: `80c5bf79 bot: update state 2026-12-18T00:14:51Z`
 ```text
 ## master...origin/master
 ```
@@ -30,8 +30,8 @@ Generated: 2026-12-17 22:13 UTC
 
 ## Activity
 
-- Last run age: `73.8` minutes
-- Runs last 1h / 2h / 24h: `0` / `20` / `100`
+- Last run age: `318.8` minutes
+- Runs last 1h / 2h / 24h: `0` / `0` / `80`
 - New positions last 24h: `0`
 - Errors last 24h: `0`
 - State balance: `$18.71`
@@ -53,7 +53,7 @@ Generated: 2026-12-17 22:13 UTC
 | Gate | Status | Detail |
 | --- | --- | --- |
 | Actions paper-only | OK | Hosted Actions must not be live. |
-| Recent bot activity | OK | 20 runs in last 2h. |
+| Recent bot activity | BLOCK | 0 runs in last 2h. |
 | New data flow | WARN | 0 new positions in last 24h; caps may explain zero. |
 | Live max bet | OK | max_bet=5.00; target <= 5. |
 | Live total exposure cap | OK | max_total_open_cost=20.00; target <= 20. |
@@ -65,6 +65,7 @@ Generated: 2026-12-17 22:13 UTC
 
 ## Agenda
 
+- Fix paper deployment or scheduler before discussing strategy.
 - Prepare compliant non-Actions live runner only after geoblock preflight passes.
 - Run fee/spread-aware edge audit before first live order.
 - Keep live launch capped at 5 USDC orders and 20 USDC total exposure.
