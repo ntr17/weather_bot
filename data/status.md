@@ -1,5 +1,5 @@
 # WeatherBot Status
-_Auto-generated 2026-12-28 07:44 UTC_
+_Auto-generated 2026-12-28 18:34 UTC_
 
 ## Summary
 | Metric | Value |
@@ -12,7 +12,7 @@ _Auto-generated 2026-12-28 07:44 UTC_
 | Win rate | 509/752 (68%) |
 | Open positions | 0 |
 | Open cost | $0.00 |
-| Markets tracked | 4884 |
+| Markets tracked | 4888 |
 | Calibration keys | 163 |
 
 ## Recent Trades (last 20)
